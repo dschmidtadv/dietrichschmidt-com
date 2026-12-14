@@ -32,7 +32,7 @@ jobs:
         run: |
           rm -rf dist
           mkdir -p dist
-          cp index.html styles.css script.js favicon.svg _headers robots.txt sitemap.xml dist/
+          cp index.html about.html styles.css script.js favicon.svg _headers robots.txt sitemap.xml dist/
           cp -r assets dist/assets
 
       - name: Verify Cloudflare secrets are configured
